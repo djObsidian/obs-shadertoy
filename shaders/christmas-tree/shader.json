@@ -1,0 +1,72 @@
+{
+  "name": "Christmas Tree Star",
+  "author": "TekF / Hazel Quantock",
+  "url": "https://www.shadertoy.com/view/wtd3D4",
+  "license": "CC BY-NC-SA 4.0",
+  "common": "common.glsl",
+  "passes": [
+    {
+      "name": "Cube A",
+      "type": "cubemap",
+      "code": "cube.glsl",
+      "channels": [
+        {
+          "type": "cubemap",
+          "source": "Cube A",
+          "filter": "nearest",
+          "wrap": "clamp"
+        },
+        {
+          "type": "cubemap",
+          "source": "media/forest",
+          "src": [
+            "media/forest_0.png",
+            "media/forest_1.png",
+            "media/forest_2.png",
+            "media/forest_3.png",
+            "media/forest_4.png",
+            "media/forest_5.png"
+          ],
+          "filter": "mipmap",
+          "wrap": "clamp",
+          "vflip": false
+        }
+      ]
+    },
+    {
+      "name": "Image",
+      "type": "image",
+      "code": "image.glsl",
+      "channels": [
+        {
+          "type": "cubemap",
+          "source": "Cube A",
+          "filter": "mipmap",
+          "wrap": "clamp"
+        },
+        {
+          "type": "cubemap",
+          "source": "media/forest",
+          "src": [
+            "media/forest_0.png",
+            "media/forest_1.png",
+            "media/forest_2.png",
+            "media/forest_3.png",
+            "media/forest_4.png",
+            "media/forest_5.png"
+          ],
+          "filter": "mipmap",
+          "wrap": "clamp",
+          "vflip": false
+        },
+        {
+          "type": "texture",
+          "src": "media/pebbles.jpg",
+          "filter": "mipmap",
+          "wrap": "repeat",
+          "vflip": true
+        }
+      ]
+    }
+  ]
+}

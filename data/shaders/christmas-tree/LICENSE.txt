@@ -1,0 +1,10 @@
+Christmas Tree Star
+by Hazel Quantock (TekF), 2019
+https://www.shadertoy.com/view/wtd3D4
+
+This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+http://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Local media packed for offline playback:
+- Forest cubemap faces from Shadertoy media
+- Pebbles texture from Shadertoy media

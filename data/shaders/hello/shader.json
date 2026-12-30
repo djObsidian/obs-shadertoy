@@ -1,0 +1,11 @@
+{
+  "name": "Hello Shadertoy",
+  "passes": [
+    {
+      "name": "Image",
+      "type": "image",
+      "code": "image.glsl",
+      "channels": []
+    }
+  ]
+}

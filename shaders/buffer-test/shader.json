@@ -1,0 +1,31 @@
+{
+  "name": "Buffer Feedback Test",
+  "passes": [
+    {
+      "name": "Buffer A",
+      "type": "buffer",
+      "code": "buffer-a.glsl",
+      "channels": [
+        {
+          "type": "buffer",
+          "source": "Buffer A",
+          "filter": "linear",
+          "wrap": "clamp"
+        }
+      ]
+    },
+    {
+      "name": "Image",
+      "type": "image",
+      "code": "image.glsl",
+      "channels": [
+        {
+          "type": "buffer",
+          "source": "Buffer A",
+          "filter": "linear",
+          "wrap": "clamp"
+        }
+      ]
+    }
+  ]
+}
